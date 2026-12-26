@@ -1,0 +1,6 @@
+{
+  "name": "Escudo Chamadas — Projeto Android (Kotlin)",
+  "description": "Projeto Android completo em Kotlin, Jetpack Compose Material 3, Room e CallScreeningService para bloquear fraudes, burlas e spam telefónico 100% offline, com simulador interativo e exportação ZIP para Android Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
